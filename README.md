@@ -15,7 +15,7 @@
 # What I Care About :
 
  -   🦀 Rust Programming Language
- -   🐧 Linux
+ -   🐧 GNU/Linux
  -   🌱 Open Source  
  -   🔒 Digital Privacy  
  -   ⚙️ Low-Level Systems Programming
