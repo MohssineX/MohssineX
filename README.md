@@ -46,9 +46,4 @@ projects = {
   <img src="https://github-readme-stats.vercel.app/api?username=MohssineX&show_icons=true&theme=radical&count_private=true" alt="MohssineX's GitHub Stats" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=MohssineX&theme=radical" alt="MohssineX's GitHub Streak" />
-</p>
-
 ---
-
