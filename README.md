@@ -43,7 +43,7 @@ projects = {
 # My GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MohssineX&show_icons=true&theme=radical&count_private=true" alt="MohssineX's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MohssineX&show_icons=true&theme=github_dark&count_private=true" alt="MohssineX's GitHub Stats" />
 </p>
 
 ---
