@@ -34,6 +34,7 @@ projects = {
     "mcls" : "https://github.com/MohssineX/mcls",
     "foss-banner" : "https://github.com/MohssineX/foss-banner",
     "ram-monitor" : "https://github.com/MohssineX/ram-monitor",
+    "oxiutils" : "https://github.com/MohssineX/oxiutils",
 
 }
 
